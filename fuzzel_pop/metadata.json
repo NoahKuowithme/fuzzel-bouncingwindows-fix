@@ -1,0 +1,21 @@
+{
+    "KPackageStructure": "KWin/Effect",
+    "KPlugin": {
+        "Name": "Fuzzel Pop",
+        "Description": "Fade and slight scale animation for the fuzzel launcher surface",
+        "Category": "Appearance",
+        "Authors": [
+            {
+                "Name": "Local"
+            }
+        ],
+        "Id": "fuzzel_pop",
+        "License": "GPLv3",
+        "Version": "0.1.0",
+        "EnabledByDefault": false,
+        "ServiceTypes": ["KWin/Effect"]
+    },
+    "X-KDE-Ordering": "60",
+    "X-Plasma-API": "javascript",
+    "X-Plasma-MainScript": "code/main.js"
+}
